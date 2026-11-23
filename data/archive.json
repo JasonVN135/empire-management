@@ -913,7 +913,7 @@
             ]
         }
     },
-        {
+    {
         "name": "Maggie Xing",
         "type": "Cultural Event",
         "date": "October 2nd, 2026",
@@ -981,7 +981,7 @@
             ]
         }
     },
-        {
+    {
         "name": "World Cultural Festival",
         "type": "Cultural Event",
         "date": "October 22nd, 2026",
@@ -1017,6 +1017,25 @@
             "Lion 1": [
                 "John Pham",
                 "Dominic Nguyen"
+            ]
+        }
+    },
+    {
+        "name": "David Zhu",
+        "type": "Vow Renewal Ceremony",
+        "date": "November 8th, 2026",
+        "day": "Sunday",
+        "start": "5:00 PM",
+        "arrive": "4:15 PM",
+        "location": "6644 Cornwallis Rd, Garner, NC",
+        "performers": {
+            "Band": [
+                "Jason Nguyen",
+                "Kiki Quinn"
+            ],
+            "Lion 1": [
+                "Peter Nguyen",
+                "John Pham"
             ]
         }
     }

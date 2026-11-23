@@ -8,5 +8,35 @@
         "arrive": "9:30 AM",
         "location": "108 Mt Carmel Church Rd, Chapel Hill, NC",
         "extra": "45 Min Drive+"
+    },
+    {
+        "name": "Cabarrus County School Event",
+        "type": "School Event",
+        "date": "February 5th, 2027",
+        "day": "Friday",
+        "start": "5:00 PM",
+        "arrive": "4:30 PM",
+        "location": "TBD",
+        "extra": "2 Hr 20 Min Drive+"
+    },
+    {
+        "name": "Lunar New Years at Open Rice",
+        "type": "Lunar New Years",
+        "date": "February 6th, 2027",
+        "day": "Saturday",
+        "start": "TBD",
+        "arrive": "TBD",
+        "location": "1100 Metropolitan Ave Unit 100, Charlotte, NC",
+        "extra": "2 Hr 40 Min Drive+"
+    },
+    {
+        "name": "Katrina Cortes McComirck's Wedding",
+        "type": "Wedding",
+        "date": "March 27th, 2027",
+        "day": "Saturday",
+        "start": "TBD",
+        "arrive": "TBD",
+        "location": "9625 SC-90, Longs, SC 29568",
+        "extra": "2 Hr 40 Min Drive+"
     }
 ]

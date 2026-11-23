@@ -1,18 +1,16 @@
 {
-    "Katrina's Wedding": {
+    "Chapel Hill Cooperative Preschool": {
         "Free": [
-            "John Pham",
             "Vy Hoang",
             "Khang Cao",
-            "Kiki Quinn",
-            "Peter Nguyen",
-            "Dominic Nguyen",
-            "Steven Pham",
-            "Jason Nguyen"
+            "Dominic Nguyen"
         ],
         "Maybe": [
-            "Kevin Sokphat"
+            "John Pham"
         ],
-        "Busy": []
+        "Busy": [
+            "Jason Nguyen",
+            "Kiki Quinn"
+        ]
     }
 }

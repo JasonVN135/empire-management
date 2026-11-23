@@ -1,23 +1,5 @@
 [
-    {
-        "name": "David Zhu",
-        "type": "Vow Renewal Ceremony",
-        "date": "November 8th, 2026",
-        "day": "Sunday",
-        "start": "5:00 PM",
-        "arrive": "4:15 PM",
-        "location": "6644 Cornwallis Rd, Garner, NC",
-        "performers": {
-            "Band": [
-                "Jason Nguyen",
-                "Kiki Quinn"
-            ],
-            "Lion 1": [
-                "Peter Nguyen",
-                "John Pham"
-            ]
-        }
-    },
+
     {
         "name": "Katrina's Wedding",
         "type": "Wedding Ceremony",
