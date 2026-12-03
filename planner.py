@@ -112,7 +112,7 @@ def is_complete_roster(counts : dict) -> bool:
 def score_lineups(lineups : list[dict]) -> list:
     
     results : list = []
-    performance_count : dict = get_performance_count()
+    performance_count : dict = get_performance_count(recency=15)
     for lineup in lineups:
         entry : dict = {"score": 0, "lineup": lineup}
         
