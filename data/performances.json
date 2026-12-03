@@ -10,6 +10,26 @@
         "extra": "15 Min Drive+, Photoshoot Only"
     },
     {
+        "name": "Cary House Party",
+        "type": "Lunary New Year Event",
+        "date": "January 23rd, 2026",
+        "day": "Friday",
+        "start": "TBD",
+        "arrive": "TBD",
+        "location": "102 Amna Lake, Cary, NC",
+        "extra": "15 Min Drive+"
+    },
+    {
+        "name": "Cary House Party",
+        "type": "Lunary New Year Event",
+        "date": "January 30th, 2026",
+        "day": "Friday",
+        "start": "TBD",
+        "arrive": "TBD",
+        "location": "102 Amna Lake, Cary, NC",
+        "extra": "15 Min Drive+"
+    },
+    {
         "name": "Devin Bass' New Years Party",
         "type": "New Years Event",
         "date": "February 6th, 2027",
@@ -59,5 +79,4 @@
         "location": "1100 W Main St, Danville, VA",
         "extra": "1 Hr 30 Min Drive+"
     }
-
 ]
