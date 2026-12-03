@@ -1,42 +1,63 @@
 [
     {
-        "name": "Chapel Hill Cooperative Preschool",
-        "type": "School Event",
-        "date": "February 5th, 2027",
-        "day": "Friday",
-        "start": "10:00 AM",
-        "arrive": "9:30 AM",
-        "location": "108 Mt Carmel Church Rd, Chapel Hill, NC",
-        "extra": "45 Min Drive+"
+        "name": "Wedding Venue Open House",
+        "type": "Wedding Event",
+        "date": "January 9th, 2027",
+        "day": "Saturday",
+        "start": "12:30 PM",
+        "arrive": "12:00 PM",
+        "location": "101 Rand Mill Rd, Garner, NC",
+        "extra": "15 Min Drive+, Photoshoot Only"
     },
     {
-        "name": "Cabarrus County School Event",
-        "type": "School Event",
-        "date": "February 5th, 2027",
-        "day": "Friday",
-        "start": "5:00 PM",
-        "arrive": "4:30 PM",
-        "location": "TBD",
-        "extra": "2 Hr 20 Min Drive+"
-    },
-    {
-        "name": "Lunar New Years at Open Rice",
-        "type": "Lunar New Years",
+        "name": "Devin Bass' New Years Party",
+        "type": "New Years Event",
         "date": "February 6th, 2027",
         "day": "Saturday",
-        "start": "TBD",
-        "arrive": "TBD",
-        "location": "1100 Metropolitan Ave Unit 100, Charlotte, NC",
-        "extra": "2 Hr 40 Min Drive+"
+        "start": "9:00 PM",
+        "arrive": "8:30 PM",
+        "location": "625 Kirby Street, Raleigh, NC",
+        "extra": "5 Min Drive, Right Outside NCSU Campus"
     },
     {
-        "name": "Katrina Cortes McComirck's Wedding",
-        "type": "Wedding",
-        "date": "March 27th, 2027",
+        "name": "Tet at Charleston",
+        "type": "New Years Event",
+        "date": "February 7th, 2027",
+        "day": "Sunday",
+        "start": "7:00 PM",
+        "arrive": "6:30 PM",
+        "location": "1051 Sam Rittenburg Blvd, Charleston, SC",
+        "extra": "4 Hr Drive+"
+    },
+    {
+        "name": "Allison Chan LNY Party",
+        "type": "Lunar New Year Event",
+        "date": "February 13th, 2027",
         "day": "Saturday",
-        "start": "TBD",
-        "arrive": "TBD",
-        "location": "9625 SC-90, Longs, SC 29568",
-        "extra": "2 Hr 40 Min Drive+"
+        "start": "4:30 PM",
+        "arrive": "4:00 PM",
+        "location": "801 Lancaster St, Durham, NC",
+        "extra": "30 Min Drive+"
+    },
+    {
+        "name": "Ceasar Virginia Casino",
+        "type": "Lunar New Year Event",
+        "date": "February 13th, 2027",
+        "day": "Saturday",
+        "start": "8:00 PM TBD",
+        "arrive": "7:15 PM TDB",
+        "location": "1100 W Main St, Danville, VA",
+        "extra": "1 Hr 30 Min Drive+"
+    },
+    {
+        "name": "Ceasar Virginia Casino",
+        "type": "Lunar New Year Event",
+        "date": "February 14th, 2027",
+        "day": "Sunday",
+        "start": "10:00 PM TBD",
+        "arrive": "9:15 PM TDB",
+        "location": "1100 W Main St, Danville, VA",
+        "extra": "1 Hr 30 Min Drive+"
     }
+
 ]

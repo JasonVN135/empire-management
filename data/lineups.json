@@ -1,5 +1,4 @@
 [
-
     {
         "name": "Katrina's Wedding",
         "type": "Wedding Ceremony",
@@ -17,6 +16,90 @@
             "Lion 1": [
                 "Steven Pham",
                 "John Pham"
+            ]
+        }
+    },
+    {
+        "name": "Chapel Hill Cooperative Preschool",
+        "type": "School Event",
+        "date": "February 5th, 2027",
+        "day": "Friday",
+        "start": "10:00 AM",
+        "arrive": "9:30 AM",
+        "location": "108 Mt Carmel Church Rd, Chapel Hill, NC",
+        "extra": "45 Min Drive+",
+        "performers": {
+            "Band": [
+                "Jason Nguyen",
+                "Dominic Nguyen"
+            ],
+            "Lion 1": [
+                "Steven Pham",
+                "Kevin Sokphat"
+            ]
+        }
+    },
+    {
+        "name": "Cabarrus County School Event",
+        "type": "School Event",
+        "date": "February 5th, 2027",
+        "day": "Friday",
+        "start": "5:00 PM",
+        "arrive": "4:30 PM",
+        "location": "4850 Roberta Rd, Concord NC",
+        "extra": "2 Hr 20 Min Drive+",
+        "performers": {
+            "Band": [
+                "Jason Nguyen",
+                "Dominic Nguyen"
+            ],
+            "Lion 1": [
+                "Nathan Kao",
+                "Kevin Sokphat"
+            ]
+        }
+    },
+    {
+        "name": "Lunar New Years at Open Rice",
+        "type": "Lunar New Years",
+        "date": "February 6th, 2027",
+        "day": "Saturday",
+        "start": "TBD",
+        "arrive": "TBD",
+        "location": "1100 Metropolitan Ave Unit 100, Charlotte, NC",
+        "extra": "2 Hr 40 Min Drive+",
+        "performers": {
+            "Band": [
+                "Jason Nguyen",
+                "Jayden Ly"
+            ],
+            "Lion 1": [
+                "Peter Nguyen",
+                "Dominic Nguyen"
+            ]
+        }
+    },
+    {
+        "name": "Katrina Cortes McComirck's Wedding",
+        "type": "Wedding",
+        "date": "March 27th, 2027",
+        "day": "Saturday",
+        "start": "TBD",
+        "arrive": "TBD",
+        "location": "9625 SC-90, Longs, SC 29568",
+        "extra": "2 Hr 40 Min Drive+",
+        "performers": {
+            "Band": [
+                "Jason Nguyen",
+                "Kiki Quinn"
+            ],
+            "Lion 1": [
+                "Jayden Ly",
+                "John Pham"
+            ],
+            "Lion 2": [
+                "Peter Nguyen",
+                "Dominic Nguyen"
             ]
         }
     }

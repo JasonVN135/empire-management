@@ -1,16 +1,69 @@
 {
     "Chapel Hill Cooperative Preschool": {
         "Free": [
-            "Vy Hoang",
-            "Khang Cao",
-            "Dominic Nguyen"
+            "Dominic Nguyen",
+            "Steven Pham",
+            "Kevin Sokphat",
+            "Nathan Kao",
+            "Jason Nguyen"
         ],
         "Maybe": [
-            "John Pham"
+            "John Pham",
+            "Jayden Ly"
         ],
         "Busy": [
-            "Jason Nguyen",
+            "Peter Nguyen",
             "Kiki Quinn"
         ]
+    },
+    "Cabarrus County School Event": {
+        "Free": [
+            "Dominic Nguyen",
+            "Kevin Sokphat",
+            "Nathan Kao",
+            "Jason Nguyen"
+        ],
+        "Maybe": [
+            "John Pham",
+            "Jayden Ly",
+            "Peter Nguyen"
+        ],
+        "Busy": [
+            "Steven Pham",
+            "Kiki Quinn"
+        ]
+    },
+    "Lunar New Years at Open Rice": {
+        "Free": [
+            "Jayden Ly",
+            "Dominic Nguyen",
+            "Peter Nguyen",
+            "Nathan Kao",
+            "Jason Nguyen"
+        ],
+        "Maybe": [
+            "John Pham",
+            "Steven Pham"
+        ],
+        "Busy": [
+            "Kevin Sokphat",
+            "Kiki Quinn"
+        ]
+    },
+    "Katrina Cortes McComirck's Wedding": {
+        "Free": [
+            "John Pham",
+            "Jayden Ly",
+            "Dominic Nguyen",
+            "Peter Nguyen",
+            "Nathan Kao",
+            "Kiki Quinn",
+            "Jason Nguyen"
+        ],
+        "Maybe": [
+            "Steven Pham",
+            "Kevin Sokphat"
+        ],
+        "Busy": []
     }
 }
