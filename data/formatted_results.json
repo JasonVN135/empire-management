@@ -1,69 +1,136 @@
 {
-    "Chapel Hill Cooperative Preschool": {
+    "Wedding Venue Open House": {
         "Free": [
-            "Dominic Nguyen",
-            "Steven Pham",
-            "Kevin Sokphat",
+            "Jayden Ly",
+            "Angelina Nguyen",
             "Nathan Kao",
-            "Jason Nguyen"
+            "Steven Pham",
+            "Dominic Nguyen",
+            "Kevin Sokphat"
         ],
         "Maybe": [
-            "John Pham",
-            "Jayden Ly"
+            "Jason Nguyen",
+            "John Pham"
         ],
         "Busy": [
             "Peter Nguyen",
             "Kiki Quinn"
         ]
     },
-    "Cabarrus County School Event": {
+    "Cary House Party": {
         "Free": [
+            "Jayden Ly",
+            "Jayden Ly",
+            "Angelina Nguyen",
+            "Peter Nguyen",
+            "Nathan Kao",
+            "Steven Pham",
+            "Steven Pham",
+            "Dominic Nguyen",
             "Dominic Nguyen",
             "Kevin Sokphat",
-            "Nathan Kao",
-            "Jason Nguyen"
+            "John Pham",
+            "John Pham"
         ],
         "Maybe": [
-            "John Pham",
-            "Jayden Ly",
-            "Peter Nguyen"
+            "Jason Nguyen",
+            "Jason Nguyen",
+            "Kiki Quinn",
+            "Kevin Sokphat"
         ],
         "Busy": [
-            "Steven Pham",
+            "Nathan Kao",
             "Kiki Quinn"
         ]
     },
-    "Lunar New Years at Open Rice": {
+    "Devin Bass' New Years Party": {
         "Free": [
             "Jayden Ly",
-            "Dominic Nguyen",
+            "Angelina Nguyen",
             "Peter Nguyen",
             "Nathan Kao",
-            "Jason Nguyen"
+            "Steven Pham",
+            "Dominic Nguyen",
+            "Kevin Sokphat",
+            "John Pham"
         ],
         "Maybe": [
-            "John Pham",
+            "Jason Nguyen"
+        ],
+        "Busy": [
+            "Kiki Quinn"
+        ]
+    },
+    "Tet at Charleston": {
+        "Free": [
+            "Jayden Ly",
+            "Peter Nguyen",
+            "Dominic Nguyen"
+        ],
+        "Maybe": [
+            "Jason Nguyen",
             "Steven Pham"
         ],
         "Busy": [
+            "Angelina Nguyen",
+            "Nathan Kao",
+            "Kiki Quinn",
             "Kevin Sokphat",
+            "John Pham"
+        ]
+    },
+    "Allison Chan LNY Party": {
+        "Free": [
+            "Jason Nguyen",
+            "Jayden Ly",
+            "Angelina Nguyen",
+            "Peter Nguyen",
+            "Nathan Kao",
+            "Steven Pham",
+            "Dominic Nguyen",
+            "John Pham"
+        ],
+        "Maybe": [
+            "Kevin Sokphat"
+        ],
+        "Busy": [
             "Kiki Quinn"
         ]
     },
-    "Katrina Cortes McComirck's Wedding": {
+    "Ceasar Virginia Casino 1": {
         "Free": [
-            "John Pham",
+            "Jason Nguyen",
             "Jayden Ly",
-            "Dominic Nguyen",
             "Peter Nguyen",
             "Nathan Kao",
+            "Dominic Nguyen",
             "Kiki Quinn",
-            "Jason Nguyen"
+            "John Pham"
         ],
         "Maybe": [
             "Steven Pham",
             "Kevin Sokphat"
         ],
-        "Busy": []
+        "Busy": [
+            "Angelina Nguyen"
+        ]
+    },
+    "Ceasar Virginia Casino 2": {
+        "Free": [
+            "Jason Nguyen",
+            "Jayden Ly",
+            "Dominic Nguyen",
+            "Peter Nguyen",
+            "John Pham"
+        ],
+        "Maybe": [
+            "Kiki Quinn",
+            "Kevin Sokphat"
+        ],
+        "Busy": [
+            "Angelina Nguyen",
+            "Nathan Kao",
+            "Steven Pham"
+        ]
     }
 }

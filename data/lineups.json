@@ -1,21 +1,17 @@
 [
     {
-        "name": "Katrina's Wedding",
-        "type": "Wedding Ceremony",
-        "date": "December 12th, 2026",
+        "name": "Wedding Venue Open House",
+        "type": "Wedding Event",
+        "date": "January 9th, 2027",
         "day": "Saturday",
-        "start": "5:00 PM",
-        "arrive": "4:15 PM",
-        "location": "105 Orange St, Wilmington NC",
-        "extra": "2 Hr Drive+",
+        "start": "12:30 PM",
+        "arrive": "12:00 PM",
+        "location": "101 Rand Mill Rd, Garner, NC",
+        "extra": "15 Min Drive+, Photoshoot Only",
         "performers": {
-            "Band": [
-                "Jason Nguyen",
-                "Vy Hoang"
-            ],
             "Lion 1": [
                 "Steven Pham",
-                "John Pham"
+                "Kevin Sokphat"
             ]
         }
     },
@@ -67,7 +63,7 @@
         "start": "TBD",
         "arrive": "TBD",
         "location": "1100 Metropolitan Ave Unit 100, Charlotte, NC",
-        "extra": "2 Hr 40 Min Drive+",
+        "extra": "2 Hr 40 Min Drive+, POSSIBLE CANCEL",
         "performers": {
             "Band": [
                 "Jason Nguyen",
@@ -76,6 +72,70 @@
             "Lion 1": [
                 "Peter Nguyen",
                 "Dominic Nguyen"
+            ]
+        }
+    },
+    {
+        "name": "Devin Bass' New Years Party",
+        "type": "New Years Event",
+        "date": "February 6th, 2027",
+        "day": "Saturday",
+        "start": "9:00 PM",
+        "arrive": "8:30 PM",
+        "location": "625 Kirby Street, Raleigh, NC",
+        "extra": "5 Min Drive, Right Outside NCSU Campus",
+        "performers": {
+            "Band": [
+                "Jason Nguyen",
+                "Angelina Nguyen"
+            ],
+            "Lion 1": [
+                "Nathan Kao",
+                "Dominic Nguyen"
+            ]
+        }
+    },
+    {
+        "name": "Allison Chan LNY Party",
+        "type": "Lunar New Year Event",
+        "date": "February 13th, 2027",
+        "day": "Saturday",
+        "start": "4:30 PM",
+        "arrive": "4:00 PM",
+        "location": "801 Lancaster St, Durham, NC",
+        "extra": "30 Min Drive+",
+        "performers": {
+            "Band": [
+                "Jason Nguyen",
+                "Jayden Ly"
+            ],
+            "Lion 1": [
+                "Steven Pham",
+                "John Pham"
+            ]
+        }
+    },
+    {
+        "name": "Ceasar Virginia Casino",
+        "type": "Lunar New Year Event",
+        "date": "February 13th, 2027",
+        "day": "Saturday",
+        "start": "8:00 PM TBD",
+        "arrive": "7:15 PM TDB",
+        "location": "1100 W Main St, Danville, VA",
+        "extra": "1 Hr 30 Min Drive+",
+        "performers": {
+            "Band": [
+                "Jason Nguyen",
+                "Kiki Quinn"
+            ],
+            "Lion 1": [
+                "Jayden Ly",
+                "John Pham"
+            ],
+            "Lion 2": [
+                "Steven Pham",
+                "Kevin Sokphat"
             ]
         }
     },

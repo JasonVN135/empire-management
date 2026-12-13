@@ -1,11 +1,1012 @@
 [
-{ "name": "John Pham", "performances": [ { "id": "Chapel Hill Cooperative Preschool", "name": "Chapel Hill Cooperative Preschool", "type": "School Event", "date": "February 5th, 2027", "day": "Friday", "start": "10:00 AM", "arrive": "9:30 AM", "location": "108 Mt Carmel Church Rd, Chapel Hill, NC", "availability": "Maybe", "extra": "45 Min Drive+" }, { "id": "Cabarrus County School Event", "name": "Cabarrus County School Event", "type": "School Event", "date": "February 5th, 2027", "day": "Friday", "start": "5:00 PM", "arrive": "4:30 PM", "location": "TBD", "availability": "Maybe", "extra": "2 Hr 20 Min Drive+" }, { "id": "Lunar New Years at Open Rice", "name": "Lunar New Years at Open Rice", "type": "Lunar New Years", "date": "February 6th, 2027", "day": "Saturday", "start": "TBD", "arrive": "TBD", "location": "1100 Metropolitan Ave Unit 100, Charlotte, NC", "availability": "Maybe", "extra": "2 Hr 40 Min Drive+" }, { "id": "Katrina Cortes McComirck's Wedding", "name": "Katrina Cortes McComirck's Wedding", "type": "Wedding", "date": "March 27th, 2027", "day": "Saturday", "start": "TBD", "arrive": "TBD", "location": "9625 SC-90, Longs, SC 29568", "availability": "Free", "extra": "2 Hr 40 Min Drive+" } ] },
-{ "name": "Jayden Ly", "performances": [ { "id": "Chapel Hill Cooperative Preschool", "name": "Chapel Hill Cooperative Preschool", "type": "School Event", "date": "February 5th, 2027", "day": "Friday", "start": "10:00 AM", "arrive": "9:30 AM", "location": "108 Mt Carmel Church Rd, Chapel Hill, NC", "availability": "Maybe", "extra": "45 Min Drive+" }, { "id": "Cabarrus County School Event", "name": "Cabarrus County School Event", "type": "School Event", "date": "February 5th, 2027", "day": "Friday", "start": "5:00 PM", "arrive": "4:30 PM", "location": "TBD", "availability": "Maybe", "extra": "2 Hr 20 Min Drive+" }, { "id": "Lunar New Years at Open Rice", "name": "Lunar New Years at Open Rice", "type": "Lunar New Years", "date": "February 6th, 2027", "day": "Saturday", "start": "TBD", "arrive": "TBD", "location": "1100 Metropolitan Ave Unit 100, Charlotte, NC", "availability": "Free", "extra": "2 Hr 40 Min Drive+" }, { "id": "Katrina Cortes McComirck's Wedding", "name": "Katrina Cortes McComirck's Wedding", "type": "Wedding", "date": "March 27th, 2027", "day": "Saturday", "start": "TBD", "arrive": "TBD", "location": "9625 SC-90, Longs, SC 29568", "availability": "Free", "extra": "2 Hr 40 Min Drive+" } ] },
-{ "name": "Dominic Nguyen", "performances": [ { "id": "Chapel Hill Cooperative Preschool", "name": "Chapel Hill Cooperative Preschool", "type": "School Event", "date": "February 5th, 2027", "day": "Friday", "start": "10:00 AM", "arrive": "9:30 AM", "location": "108 Mt Carmel Church Rd, Chapel Hill, NC", "availability": "Free", "extra": "45 Min Drive+" }, { "id": "Cabarrus County School Event", "name": "Cabarrus County School Event", "type": "School Event", "date": "February 5th, 2027", "day": "Friday", "start": "5:00 PM", "arrive": "4:30 PM", "location": "TBD", "availability": "Free", "extra": "2 Hr 20 Min Drive+" }, { "id": "Lunar New Years at Open Rice", "name": "Lunar New Years at Open Rice", "type": "Lunar New Years", "date": "February 6th, 2027", "day": "Saturday", "start": "TBD", "arrive": "TBD", "location": "1100 Metropolitan Ave Unit 100, Charlotte, NC", "availability": "Free", "extra": "2 Hr 40 Min Drive+" }, { "id": "Katrina Cortes McComirck's Wedding", "name": "Katrina Cortes McComirck's Wedding", "type": "Wedding", "date": "March 27th, 2027", "day": "Saturday", "start": "TBD", "arrive": "TBD", "location": "9625 SC-90, Longs, SC 29568", "availability": "Free", "extra": "2 Hr 40 Min Drive+" } ] },
-{ "name": "Peter Nguyen", "performances": [ { "id": "Chapel Hill Cooperative Preschool", "name": "Chapel Hill Cooperative Preschool", "type": "School Event", "date": "February 5th, 2027", "day": "Friday", "start": "10:00 AM", "arrive": "9:30 AM", "location": "108 Mt Carmel Church Rd, Chapel Hill, NC", "availability": "Busy", "extra": "45 Min Drive+" }, { "id": "Cabarrus County School Event", "name": "Cabarrus County School Event", "type": "School Event", "date": "February 5th, 2027", "day": "Friday", "start": "5:00 PM", "arrive": "4:30 PM", "location": "TBD", "availability": "Maybe", "extra": "2 Hr 20 Min Drive+" }, { "id": "Lunar New Years at Open Rice", "name": "Lunar New Years at Open Rice", "type": "Lunar New Years", "date": "February 6th, 2027", "day": "Saturday", "start": "TBD", "arrive": "TBD", "location": "1100 Metropolitan Ave Unit 100, Charlotte, NC", "availability": "Free", "extra": "2 Hr 40 Min Drive+" }, { "id": "Katrina Cortes McComirck's Wedding", "name": "Katrina Cortes McComirck's Wedding", "type": "Wedding", "date": "March 27th, 2027", "day": "Saturday", "start": "TBD", "arrive": "TBD", "location": "9625 SC-90, Longs, SC 29568", "availability": "Free", "extra": "2 Hr 40 Min Drive+" } ] },
-{ "name": "Steven Pham", "performances": [ { "id": "Chapel Hill Cooperative Preschool", "name": "Chapel Hill Cooperative Preschool", "type": "School Event", "date": "February 5th, 2027", "day": "Friday", "start": "10:00 AM", "arrive": "9:30 AM", "location": "108 Mt Carmel Church Rd, Chapel Hill, NC", "availability": "Free", "extra": "45 Min Drive+" }, { "id": "Cabarrus County School Event", "name": "Cabarrus County School Event", "type": "School Event", "date": "February 5th, 2027", "day": "Friday", "start": "5:00 PM", "arrive": "4:30 PM", "location": "TBD", "availability": "Busy", "extra": "2 Hr 20 Min Drive+" }, { "id": "Lunar New Years at Open Rice", "name": "Lunar New Years at Open Rice", "type": "Lunar New Years", "date": "February 6th, 2027", "day": "Saturday", "start": "TBD", "arrive": "TBD", "location": "1100 Metropolitan Ave Unit 100, Charlotte, NC", "availability": "Maybe", "extra": "2 Hr 40 Min Drive+" }, { "id": "Katrina Cortes McComirck's Wedding", "name": "Katrina Cortes McComirck's Wedding", "type": "Wedding", "date": "March 27th, 2027", "day": "Saturday", "start": "TBD", "arrive": "TBD", "location": "9625 SC-90, Longs, SC 29568", "availability": "Maybe", "extra": "2 Hr 40 Min Drive+" } ] },
-{ "name": "Kevin Sokphat", "performances": [ { "id": "Chapel Hill Cooperative Preschool", "name": "Chapel Hill Cooperative Preschool", "type": "School Event", "date": "February 5th, 2027", "day": "Friday", "start": "10:00 AM", "arrive": "9:30 AM", "location": "108 Mt Carmel Church Rd, Chapel Hill, NC", "availability": "Free", "extra": "45 Min Drive+" }, { "id": "Cabarrus County School Event", "name": "Cabarrus County School Event", "type": "School Event", "date": "February 5th, 2027", "day": "Friday", "start": "5:00 PM", "arrive": "4:30 PM", "location": "TBD", "availability": "Free", "extra": "2 Hr 20 Min Drive+" }, { "id": "Lunar New Years at Open Rice", "name": "Lunar New Years at Open Rice", "type": "Lunar New Years", "date": "February 6th, 2027", "day": "Saturday", "start": "TBD", "arrive": "TBD", "location": "1100 Metropolitan Ave Unit 100, Charlotte, NC", "availability": "Busy", "extra": "2 Hr 40 Min Drive+" }, { "id": "Katrina Cortes McComirck's Wedding", "name": "Katrina Cortes McComirck's Wedding", "type": "Wedding", "date": "March 27th, 2027", "day": "Saturday", "start": "TBD", "arrive": "TBD", "location": "9625 SC-90, Longs, SC 29568", "availability": "Maybe", "extra": "2 Hr 40 Min Drive+" } ] },
-{ "name": "Nathan Kao", "performances": [ { "id": "Chapel Hill Cooperative Preschool", "name": "Chapel Hill Cooperative Preschool", "type": "School Event", "date": "February 5th, 2027", "day": "Friday", "start": "10:00 AM", "arrive": "9:30 AM", "location": "108 Mt Carmel Church Rd, Chapel Hill, NC", "availability": "Free", "extra": "45 Min Drive+" }, { "id": "Cabarrus County School Event", "name": "Cabarrus County School Event", "type": "School Event", "date": "February 5th, 2027", "day": "Friday", "start": "5:00 PM", "arrive": "4:30 PM", "location": "TBD", "availability": "Free", "extra": "2 Hr 20 Min Drive+" }, { "id": "Lunar New Years at Open Rice", "name": "Lunar New Years at Open Rice", "type": "Lunar New Years", "date": "February 6th, 2027", "day": "Saturday", "start": "TBD", "arrive": "TBD", "location": "1100 Metropolitan Ave Unit 100, Charlotte, NC", "availability": "Free", "extra": "2 Hr 40 Min Drive+" }, { "id": "Katrina Cortes McComirck's Wedding", "name": "Katrina Cortes McComirck's Wedding", "type": "Wedding", "date": "March 27th, 2027", "day": "Saturday", "start": "TBD", "arrive": "TBD", "location": "9625 SC-90, Longs, SC 29568", "availability": "Free", "extra": "2 Hr 40 Min Drive+" } ] },
-{ "name": "Kiki Quinn", "performances": [ { "id": "Chapel Hill Cooperative Preschool", "name": "Chapel Hill Cooperative Preschool", "type": "School Event", "date": "February 5th, 2027", "day": "Friday", "start": "10:00 AM", "arrive": "9:30 AM", "location": "108 Mt Carmel Church Rd, Chapel Hill, NC", "availability": "Busy", "extra": "45 Min Drive+" }, { "id": "Cabarrus County School Event", "name": "Cabarrus County School Event", "type": "School Event", "date": "February 5th, 2027", "day": "Friday", "start": "5:00 PM", "arrive": "4:30 PM", "location": "TBD", "availability": "Busy", "extra": "2 Hr 20 Min Drive+" }, { "id": "Lunar New Years at Open Rice", "name": "Lunar New Years at Open Rice", "type": "Lunar New Years", "date": "February 6th, 2027", "day": "Saturday", "start": "TBD", "arrive": "TBD", "location": "1100 Metropolitan Ave Unit 100, Charlotte, NC", "availability": "Busy", "extra": "2 Hr 40 Min Drive+" }, { "id": "Katrina Cortes McComirck's Wedding", "name": "Katrina Cortes McComirck's Wedding", "type": "Wedding", "date": "March 27th, 2027", "day": "Saturday", "start": "TBD", "arrive": "TBD", "location": "9625 SC-90, Longs, SC 29568", "availability": "Free", "extra": "2 Hr 40 Min Drive+" } ] },
-{ "name": "Jason Nguyen", "performances": [ { "id": "Chapel Hill Cooperative Preschool", "name": "Chapel Hill Cooperative Preschool", "type": "School Event", "date": "February 5th, 2027", "day": "Friday", "start": "10:00 AM", "arrive": "9:30 AM", "location": "108 Mt Carmel Church Rd, Chapel Hill, NC", "availability": "Free", "extra": "45 Min Drive+" }, { "id": "Cabarrus County School Event", "name": "Cabarrus County School Event", "type": "School Event", "date": "February 5th, 2027", "day": "Friday", "start": "5:00 PM", "arrive": "4:30 PM", "location": "TBD", "availability": "Free", "extra": "2 Hr 20 Min Drive+" }, { "id": "Lunar New Years at Open Rice", "name": "Lunar New Years at Open Rice", "type": "Lunar New Years", "date": "February 6th, 2027", "day": "Saturday", "start": "TBD", "arrive": "TBD", "location": "1100 Metropolitan Ave Unit 100, Charlotte, NC", "availability": "Free", "extra": "2 Hr 40 Min Drive+" }, { "id": "Katrina Cortes McComirck's Wedding", "name": "Katrina Cortes McComirck's Wedding", "type": "Wedding", "date": "March 27th, 2027", "day": "Saturday", "start": "TBD", "arrive": "TBD", "location": "9625 SC-90, Longs, SC 29568", "availability": "Free", "extra": "2 Hr 40 Min Drive+" } ] }
+    {
+        "name": "Jason Nguyen",
+        "performances": [
+            {
+                "id": "Wedding Venue Open House",
+                "name": "Wedding Venue Open House",
+                "type": "Wedding Event",
+                "date": "January 9th, 2027",
+                "day": "Saturday",
+                "start": "12:30 PM",
+                "arrive": "12:00 PM",
+                "location": "101 Rand Mill Rd, Garner, NC",
+                "availability": "Maybe",
+                "extra": "15 Min Drive+, Photoshoot Only"
+            },
+            {
+                "id": "Cary House Party",
+                "name": "Cary House Party",
+                "type": "Lunary New Year Event",
+                "date": "January 23rd, 2026",
+                "day": "Saturday",
+                "start": "TBD",
+                "arrive": "TBD",
+                "location": "102 Amna Lake, Cary, NC",
+                "availability": "Maybe",
+                "extra": "15 Min Drive+"
+            },
+            {
+                "id": "Cary House Party",
+                "name": "Cary House Party",
+                "type": "Lunary New Year Event",
+                "date": "January 30th, 2026",
+                "day": "Saturday",
+                "start": "TBD",
+                "arrive": "TBD",
+                "location": "102 Amna Lake, Cary, NC",
+                "availability": "Maybe",
+                "extra": "15 Min Drive+"
+            },
+            {
+                "id": "Devin Bass' New Years Party",
+                "name": "Devin Bass' New Years Party",
+                "type": "New Years Event",
+                "date": "February 6th, 2027",
+                "day": "Saturday",
+                "start": "9:00 PM",
+                "arrive": "8:30 PM",
+                "location": "625 Kirby Street, Raleigh, NC",
+                "availability": "Maybe",
+                "extra": "5 Min Drive, Right Outside NCSU Campus"
+            },
+            {
+                "id": "Tet at Charleston",
+                "name": "Tet at Charleston",
+                "type": "New Years Event",
+                "date": "February 7th, 2027",
+                "day": "Sunday",
+                "start": "7:00 PM",
+                "arrive": "6:30 PM",
+                "location": "1051 Sam Rittenburg Blvd, Charleston, SC",
+                "availability": "Maybe",
+                "extra": "4 Hr Drive+"
+            },
+            {
+                "id": "Allison Chan LNY Party",
+                "name": "Allison Chan LNY Party",
+                "type": "Lunar New Year Event",
+                "date": "February 13th, 2027",
+                "day": "Saturday",
+                "start": "4:30 PM",
+                "arrive": "4:00 PM",
+                "location": "801 Lancaster St, Durham, NC",
+                "availability": "Free",
+                "extra": "30 Min Drive+"
+            },
+            {
+                "id": "Ceasar Virginia Casino",
+                "name": "Ceasar Virginia Casino",
+                "type": "Lunar New Year Event",
+                "date": "February 13th, 2027",
+                "day": "Saturday",
+                "start": "8:00 PM TBD",
+                "arrive": "7:15 PM TDB",
+                "location": "1100 W Main St, Danville, VA",
+                "availability": "Free",
+                "extra": "1 Hr 30 Min Drive+"
+            },
+            {
+                "id": "Ceasar Virginia Casino",
+                "name": "Ceasar Virginia Casino",
+                "type": "Lunar New Year Event",
+                "date": "February 14th, 2027",
+                "day": "Sunday",
+                "start": "10:00 PM TBD",
+                "arrive": "9:15 PM TDB",
+                "location": "1100 W Main St, Danville, VA",
+                "availability": "Free",
+                "extra": "1 Hr 30 Min Drive+"
+            }
+        ]
+    },
+    {
+        "name": "Jayden Ly",
+        "performances": [
+            {
+                "id": "Wedding Venue Open House",
+                "name": "Wedding Venue Open House",
+                "type": "Wedding Event",
+                "date": "January 9th, 2027",
+                "day": "Saturday",
+                "start": "12:30 PM",
+                "arrive": "12:00 PM",
+                "location": "101 Rand Mill Rd, Garner, NC",
+                "availability": "Free",
+                "extra": "15 Min Drive+, Photoshoot Only"
+            },
+            {
+                "id": "Cary House Party",
+                "name": "Cary House Party",
+                "type": "Lunary New Year Event",
+                "date": "January 23rd, 2026",
+                "day": "Saturday",
+                "start": "TBD",
+                "arrive": "TBD",
+                "location": "102 Amna Lake, Cary, NC",
+                "availability": "Free",
+                "extra": "15 Min Drive+"
+            },
+            {
+                "id": "Cary House Party",
+                "name": "Cary House Party",
+                "type": "Lunary New Year Event",
+                "date": "January 30th, 2026",
+                "day": "Saturday",
+                "start": "TBD",
+                "arrive": "TBD",
+                "location": "102 Amna Lake, Cary, NC",
+                "availability": "Free",
+                "extra": "15 Min Drive+"
+            },
+            {
+                "id": "Devin Bass' New Years Party",
+                "name": "Devin Bass' New Years Party",
+                "type": "New Years Event",
+                "date": "February 6th, 2027",
+                "day": "Saturday",
+                "start": "9:00 PM",
+                "arrive": "8:30 PM",
+                "location": "625 Kirby Street, Raleigh, NC",
+                "availability": "Free",
+                "extra": "5 Min Drive, Right Outside NCSU Campus"
+            },
+            {
+                "id": "Tet at Charleston",
+                "name": "Tet at Charleston",
+                "type": "New Years Event",
+                "date": "February 7th, 2027",
+                "day": "Sunday",
+                "start": "7:00 PM",
+                "arrive": "6:30 PM",
+                "location": "1051 Sam Rittenburg Blvd, Charleston, SC",
+                "availability": "Free",
+                "extra": "4 Hr Drive+"
+            },
+            {
+                "id": "Allison Chan LNY Party",
+                "name": "Allison Chan LNY Party",
+                "type": "Lunar New Year Event",
+                "date": "February 13th, 2027",
+                "day": "Saturday",
+                "start": "4:30 PM",
+                "arrive": "4:00 PM",
+                "location": "801 Lancaster St, Durham, NC",
+                "availability": "Free",
+                "extra": "30 Min Drive+"
+            },
+            {
+                "id": "Ceasar Virginia Casino",
+                "name": "Ceasar Virginia Casino",
+                "type": "Lunar New Year Event",
+                "date": "February 13th, 2027",
+                "day": "Saturday",
+                "start": "8:00 PM TBD",
+                "arrive": "7:15 PM TDB",
+                "location": "1100 W Main St, Danville, VA",
+                "availability": "Free",
+                "extra": "1 Hr 30 Min Drive+"
+            },
+            {
+                "id": "Ceasar Virginia Casino",
+                "name": "Ceasar Virginia Casino",
+                "type": "Lunar New Year Event",
+                "date": "February 14th, 2027",
+                "day": "Sunday",
+                "start": "10:00 PM TBD",
+                "arrive": "9:15 PM TDB",
+                "location": "1100 W Main St, Danville, VA",
+                "availability": "Free",
+                "extra": "1 Hr 30 Min Drive+"
+            }
+        ]
+    },
+    {
+        "name": "Angelina Nguyen",
+        "performances": [
+            {
+                "id": "Wedding Venue Open House",
+                "name": "Wedding Venue Open House",
+                "type": "Wedding Event",
+                "date": "January 9th, 2027",
+                "day": "Saturday",
+                "start": "12:30 PM",
+                "arrive": "12:00 PM",
+                "location": "101 Rand Mill Rd, Garner, NC",
+                "availability": "Free",
+                "extra": "15 Min Drive+, Photoshoot Only"
+            },
+            {
+                "id": "Cary House Party",
+                "name": "Cary House Party",
+                "type": "Lunary New Year Event",
+                "date": "January 23rd, 2026",
+                "day": "Saturday",
+                "start": "TBD",
+                "arrive": "TBD",
+                "location": "102 Amna Lake, Cary, NC",
+                "availability": "Free",
+                "extra": "15 Min Drive+"
+            },
+            {
+                "id": "Cary House Party",
+                "name": "Cary House Party",
+                "type": "Lunary New Year Event",
+                "date": "January 30th, 2026",
+                "day": "Saturday",
+                "start": "TBD",
+                "arrive": "TBD",
+                "location": "102 Amna Lake, Cary, NC",
+                "availability": "Free",
+                "extra": "15 Min Drive+"
+            },
+            {
+                "id": "Devin Bass' New Years Party",
+                "name": "Devin Bass' New Years Party",
+                "type": "New Years Event",
+                "date": "February 6th, 2027",
+                "day": "Saturday",
+                "start": "9:00 PM",
+                "arrive": "8:30 PM",
+                "location": "625 Kirby Street, Raleigh, NC",
+                "availability": "Free",
+                "extra": "5 Min Drive, Right Outside NCSU Campus"
+            },
+            {
+                "id": "Tet at Charleston",
+                "name": "Tet at Charleston",
+                "type": "New Years Event",
+                "date": "February 7th, 2027",
+                "day": "Sunday",
+                "start": "7:00 PM",
+                "arrive": "6:30 PM",
+                "location": "1051 Sam Rittenburg Blvd, Charleston, SC",
+                "availability": "Busy",
+                "extra": "4 Hr Drive+"
+            },
+            {
+                "id": "Allison Chan LNY Party",
+                "name": "Allison Chan LNY Party",
+                "type": "Lunar New Year Event",
+                "date": "February 13th, 2027",
+                "day": "Saturday",
+                "start": "4:30 PM",
+                "arrive": "4:00 PM",
+                "location": "801 Lancaster St, Durham, NC",
+                "availability": "Free",
+                "extra": "30 Min Drive+"
+            },
+            {
+                "id": "Ceasar Virginia Casino",
+                "name": "Ceasar Virginia Casino",
+                "type": "Lunar New Year Event",
+                "date": "February 13th, 2027",
+                "day": "Saturday",
+                "start": "8:00 PM TBD",
+                "arrive": "7:15 PM TDB",
+                "location": "1100 W Main St, Danville, VA",
+                "availability": "Busy",
+                "extra": "1 Hr 30 Min Drive+"
+            },
+            {
+                "id": "Ceasar Virginia Casino",
+                "name": "Ceasar Virginia Casino",
+                "type": "Lunar New Year Event",
+                "date": "February 14th, 2027",
+                "day": "Sunday",
+                "start": "10:00 PM TBD",
+                "arrive": "9:15 PM TDB",
+                "location": "1100 W Main St, Danville, VA",
+                "availability": "Busy",
+                "extra": "1 Hr 30 Min Drive+"
+            }
+        ]
+    },
+    {
+        "name": "Peter Nguyen",
+        "performances": [
+            {
+                "id": "Wedding Venue Open House",
+                "name": "Wedding Venue Open House",
+                "type": "Wedding Event",
+                "date": "January 9th, 2027",
+                "day": "Saturday",
+                "start": "12:30 PM",
+                "arrive": "12:00 PM",
+                "location": "101 Rand Mill Rd, Garner, NC",
+                "availability": "Busy",
+                "extra": "15 Min Drive+, Photoshoot Only"
+            },
+            {
+                "id": "Cary House Party",
+                "name": "Cary House Party",
+                "type": "Lunary New Year Event",
+                "date": "January 23rd, 2026",
+                "day": "Saturday",
+                "start": "TBD",
+                "arrive": "TBD",
+                "location": "102 Amna Lake, Cary, NC",
+                "availability": "Free",
+                "extra": "15 Min Drive+"
+            },
+            {
+                "id": "Cary House Party",
+                "name": "Cary House Party",
+                "type": "Lunary New Year Event",
+                "date": "January 30th, 2026",
+                "day": "Saturday",
+                "start": "TBD",
+                "arrive": "TBD",
+                "location": "102 Amna Lake, Cary, NC",
+                "availability": "Free",
+                "extra": "15 Min Drive+"
+            },
+            {
+                "id": "Devin Bass' New Years Party",
+                "name": "Devin Bass' New Years Party",
+                "type": "New Years Event",
+                "date": "February 6th, 2027",
+                "day": "Saturday",
+                "start": "9:00 PM",
+                "arrive": "8:30 PM",
+                "location": "625 Kirby Street, Raleigh, NC",
+                "availability": "Free",
+                "extra": "5 Min Drive, Right Outside NCSU Campus"
+            },
+            {
+                "id": "Tet at Charleston",
+                "name": "Tet at Charleston",
+                "type": "New Years Event",
+                "date": "February 7th, 2027",
+                "day": "Sunday",
+                "start": "7:00 PM",
+                "arrive": "6:30 PM",
+                "location": "1051 Sam Rittenburg Blvd, Charleston, SC",
+                "availability": "Free",
+                "extra": "4 Hr Drive+"
+            },
+            {
+                "id": "Allison Chan LNY Party",
+                "name": "Allison Chan LNY Party",
+                "type": "Lunar New Year Event",
+                "date": "February 13th, 2027",
+                "day": "Saturday",
+                "start": "4:30 PM",
+                "arrive": "4:00 PM",
+                "location": "801 Lancaster St, Durham, NC",
+                "availability": "Free",
+                "extra": "30 Min Drive+"
+            },
+            {
+                "id": "Ceasar Virginia Casino",
+                "name": "Ceasar Virginia Casino",
+                "type": "Lunar New Year Event",
+                "date": "February 13th, 2027",
+                "day": "Saturday",
+                "start": "8:00 PM TBD",
+                "arrive": "7:15 PM TDB",
+                "location": "1100 W Main St, Danville, VA",
+                "availability": "Free",
+                "extra": "1 Hr 30 Min Drive+"
+            },
+            {
+                "id": "Ceasar Virginia Casino",
+                "name": "Ceasar Virginia Casino",
+                "type": "Lunar New Year Event",
+                "date": "February 14th, 2027",
+                "day": "Sunday",
+                "start": "10:00 PM TBD",
+                "arrive": "9:15 PM TDB",
+                "location": "1100 W Main St, Danville, VA",
+                "availability": "Free",
+                "extra": "1 Hr 30 Min Drive+"
+            }
+        ]
+    },
+    {
+        "name": "Nathan Kao",
+        "performances": [
+            {
+                "id": "Wedding Venue Open House",
+                "name": "Wedding Venue Open House",
+                "type": "Wedding Event",
+                "date": "January 9th, 2027",
+                "day": "Saturday",
+                "start": "12:30 PM",
+                "arrive": "12:00 PM",
+                "location": "101 Rand Mill Rd, Garner, NC",
+                "availability": "Free",
+                "extra": "15 Min Drive+, Photoshoot Only"
+            },
+            {
+                "id": "Cary House Party",
+                "name": "Cary House Party",
+                "type": "Lunary New Year Event",
+                "date": "January 23rd, 2026",
+                "day": "Saturday",
+                "start": "TBD",
+                "arrive": "TBD",
+                "location": "102 Amna Lake, Cary, NC",
+                "availability": "Free",
+                "extra": "15 Min Drive+"
+            },
+            {
+                "id": "Cary House Party",
+                "name": "Cary House Party",
+                "type": "Lunary New Year Event",
+                "date": "January 30th, 2026",
+                "day": "Saturday",
+                "start": "TBD",
+                "arrive": "TBD",
+                "location": "102 Amna Lake, Cary, NC",
+                "availability": "Busy",
+                "extra": "15 Min Drive+"
+            },
+            {
+                "id": "Devin Bass' New Years Party",
+                "name": "Devin Bass' New Years Party",
+                "type": "New Years Event",
+                "date": "February 6th, 2027",
+                "day": "Saturday",
+                "start": "9:00 PM",
+                "arrive": "8:30 PM",
+                "location": "625 Kirby Street, Raleigh, NC",
+                "availability": "Free",
+                "extra": "5 Min Drive, Right Outside NCSU Campus"
+            },
+            {
+                "id": "Tet at Charleston",
+                "name": "Tet at Charleston",
+                "type": "New Years Event",
+                "date": "February 7th, 2027",
+                "day": "Sunday",
+                "start": "7:00 PM",
+                "arrive": "6:30 PM",
+                "location": "1051 Sam Rittenburg Blvd, Charleston, SC",
+                "availability": "Busy",
+                "extra": "4 Hr Drive+"
+            },
+            {
+                "id": "Allison Chan LNY Party",
+                "name": "Allison Chan LNY Party",
+                "type": "Lunar New Year Event",
+                "date": "February 13th, 2027",
+                "day": "Saturday",
+                "start": "4:30 PM",
+                "arrive": "4:00 PM",
+                "location": "801 Lancaster St, Durham, NC",
+                "availability": "Free",
+                "extra": "30 Min Drive+"
+            },
+            {
+                "id": "Ceasar Virginia Casino",
+                "name": "Ceasar Virginia Casino",
+                "type": "Lunar New Year Event",
+                "date": "February 13th, 2027",
+                "day": "Saturday",
+                "start": "8:00 PM TBD",
+                "arrive": "7:15 PM TDB",
+                "location": "1100 W Main St, Danville, VA",
+                "availability": "Free",
+                "extra": "1 Hr 30 Min Drive+"
+            },
+            {
+                "id": "Ceasar Virginia Casino",
+                "name": "Ceasar Virginia Casino",
+                "type": "Lunar New Year Event",
+                "date": "February 14th, 2027",
+                "day": "Sunday",
+                "start": "10:00 PM TBD",
+                "arrive": "9:15 PM TDB",
+                "location": "1100 W Main St, Danville, VA",
+                "availability": "Busy",
+                "extra": "1 Hr 30 Min Drive+"
+            }
+        ]
+    },
+    {
+        "name": "Steven Pham",
+        "performances": [
+            {
+                "id": "Wedding Venue Open House",
+                "name": "Wedding Venue Open House",
+                "type": "Wedding Event",
+                "date": "January 9th, 2027",
+                "day": "Saturday",
+                "start": "12:30 PM",
+                "arrive": "12:00 PM",
+                "location": "101 Rand Mill Rd, Garner, NC",
+                "availability": "Free",
+                "extra": "15 Min Drive+, Photoshoot Only"
+            },
+            {
+                "id": "Cary House Party",
+                "name": "Cary House Party",
+                "type": "Lunary New Year Event",
+                "date": "January 23rd, 2026",
+                "day": "Saturday",
+                "start": "TBD",
+                "arrive": "TBD",
+                "location": "102 Amna Lake, Cary, NC",
+                "availability": "Free",
+                "extra": "15 Min Drive+"
+            },
+            {
+                "id": "Cary House Party",
+                "name": "Cary House Party",
+                "type": "Lunary New Year Event",
+                "date": "January 30th, 2026",
+                "day": "Saturday",
+                "start": "TBD",
+                "arrive": "TBD",
+                "location": "102 Amna Lake, Cary, NC",
+                "availability": "Free",
+                "extra": "15 Min Drive+"
+            },
+            {
+                "id": "Devin Bass' New Years Party",
+                "name": "Devin Bass' New Years Party",
+                "type": "New Years Event",
+                "date": "February 6th, 2027",
+                "day": "Saturday",
+                "start": "9:00 PM",
+                "arrive": "8:30 PM",
+                "location": "625 Kirby Street, Raleigh, NC",
+                "availability": "Free",
+                "extra": "5 Min Drive, Right Outside NCSU Campus"
+            },
+            {
+                "id": "Tet at Charleston",
+                "name": "Tet at Charleston",
+                "type": "New Years Event",
+                "date": "February 7th, 2027",
+                "day": "Sunday",
+                "start": "7:00 PM",
+                "arrive": "6:30 PM",
+                "location": "1051 Sam Rittenburg Blvd, Charleston, SC",
+                "availability": "Maybe",
+                "extra": "4 Hr Drive+"
+            },
+            {
+                "id": "Allison Chan LNY Party",
+                "name": "Allison Chan LNY Party",
+                "type": "Lunar New Year Event",
+                "date": "February 13th, 2027",
+                "day": "Saturday",
+                "start": "4:30 PM",
+                "arrive": "4:00 PM",
+                "location": "801 Lancaster St, Durham, NC",
+                "availability": "Free",
+                "extra": "30 Min Drive+"
+            },
+            {
+                "id": "Ceasar Virginia Casino",
+                "name": "Ceasar Virginia Casino",
+                "type": "Lunar New Year Event",
+                "date": "February 13th, 2027",
+                "day": "Saturday",
+                "start": "8:00 PM TBD",
+                "arrive": "7:15 PM TDB",
+                "location": "1100 W Main St, Danville, VA",
+                "availability": "Maybe",
+                "extra": "1 Hr 30 Min Drive+"
+            },
+            {
+                "id": "Ceasar Virginia Casino",
+                "name": "Ceasar Virginia Casino",
+                "type": "Lunar New Year Event",
+                "date": "February 14th, 2027",
+                "day": "Sunday",
+                "start": "10:00 PM TBD",
+                "arrive": "9:15 PM TDB",
+                "location": "1100 W Main St, Danville, VA",
+                "availability": "Busy",
+                "extra": "1 Hr 30 Min Drive+"
+            }
+        ]
+    },
+    {
+        "name": "Dominic Nguyen",
+        "performances": [
+            {
+                "id": "Wedding Venue Open House",
+                "name": "Wedding Venue Open House",
+                "type": "Wedding Event",
+                "date": "January 9th, 2027",
+                "day": "Saturday",
+                "start": "12:30 PM",
+                "arrive": "12:00 PM",
+                "location": "101 Rand Mill Rd, Garner, NC",
+                "availability": "Free",
+                "extra": "15 Min Drive+, Photoshoot Only"
+            },
+            {
+                "id": "Cary House Party",
+                "name": "Cary House Party",
+                "type": "Lunary New Year Event",
+                "date": "January 23rd, 2026",
+                "day": "Saturday",
+                "start": "TBD",
+                "arrive": "TBD",
+                "location": "102 Amna Lake, Cary, NC",
+                "availability": "Free",
+                "extra": "15 Min Drive+"
+            },
+            {
+                "id": "Cary House Party",
+                "name": "Cary House Party",
+                "type": "Lunary New Year Event",
+                "date": "January 30th, 2026",
+                "day": "Saturday",
+                "start": "TBD",
+                "arrive": "TBD",
+                "location": "102 Amna Lake, Cary, NC",
+                "availability": "Free",
+                "extra": "15 Min Drive+"
+            },
+            {
+                "id": "Devin Bass' New Years Party",
+                "name": "Devin Bass' New Years Party",
+                "type": "New Years Event",
+                "date": "February 6th, 2027",
+                "day": "Saturday",
+                "start": "9:00 PM",
+                "arrive": "8:30 PM",
+                "location": "625 Kirby Street, Raleigh, NC",
+                "availability": "Free",
+                "extra": "5 Min Drive, Right Outside NCSU Campus"
+            },
+            {
+                "id": "Tet at Charleston",
+                "name": "Tet at Charleston",
+                "type": "New Years Event",
+                "date": "February 7th, 2027",
+                "day": "Sunday",
+                "start": "7:00 PM",
+                "arrive": "6:30 PM",
+                "location": "1051 Sam Rittenburg Blvd, Charleston, SC",
+                "availability": "Free",
+                "extra": "4 Hr Drive+"
+            },
+            {
+                "id": "Allison Chan LNY Party",
+                "name": "Allison Chan LNY Party",
+                "type": "Lunar New Year Event",
+                "date": "February 13th, 2027",
+                "day": "Saturday",
+                "start": "4:30 PM",
+                "arrive": "4:00 PM",
+                "location": "801 Lancaster St, Durham, NC",
+                "availability": "Free",
+                "extra": "30 Min Drive+"
+            },
+            {
+                "id": "Ceasar Virginia Casino",
+                "name": "Ceasar Virginia Casino",
+                "type": "Lunar New Year Event",
+                "date": "February 13th, 2027",
+                "day": "Saturday",
+                "start": "8:00 PM TBD",
+                "arrive": "7:15 PM TDB",
+                "location": "1100 W Main St, Danville, VA",
+                "availability": "Free",
+                "extra": "1 Hr 30 Min Drive+"
+            },
+            {
+                "id": "Ceasar Virginia Casino",
+                "name": "Ceasar Virginia Casino",
+                "type": "Lunar New Year Event",
+                "date": "February 14th, 2027",
+                "day": "Sunday",
+                "start": "10:00 PM TBD",
+                "arrive": "9:15 PM TDB",
+                "location": "1100 W Main St, Danville, VA",
+                "availability": "Free",
+                "extra": "1 Hr 30 Min Drive+"
+            }
+        ]
+    },
+    {
+        "name": "Kiki Quinn",
+        "performances": [
+            {
+                "id": "Wedding Venue Open House",
+                "name": "Wedding Venue Open House",
+                "type": "Wedding Event",
+                "date": "January 9th, 2027",
+                "day": "Saturday",
+                "start": "12:30 PM",
+                "arrive": "12:00 PM",
+                "location": "101 Rand Mill Rd, Garner, NC",
+                "availability": "Busy",
+                "extra": "15 Min Drive+, Photoshoot Only"
+            },
+            {
+                "id": "Cary House Party",
+                "name": "Cary House Party",
+                "type": "Lunary New Year Event",
+                "date": "January 23rd, 2026",
+                "day": "Saturday",
+                "start": "TBD",
+                "arrive": "TBD",
+                "location": "102 Amna Lake, Cary, NC",
+                "availability": "Busy",
+                "extra": "15 Min Drive+"
+            },
+            {
+                "id": "Cary House Party",
+                "name": "Cary House Party",
+                "type": "Lunary New Year Event",
+                "date": "January 30th, 2026",
+                "day": "Saturday",
+                "start": "TBD",
+                "arrive": "TBD",
+                "location": "102 Amna Lake, Cary, NC",
+                "availability": "Maybe",
+                "extra": "15 Min Drive+"
+            },
+            {
+                "id": "Devin Bass' New Years Party",
+                "name": "Devin Bass' New Years Party",
+                "type": "New Years Event",
+                "date": "February 6th, 2027",
+                "day": "Saturday",
+                "start": "9:00 PM",
+                "arrive": "8:30 PM",
+                "location": "625 Kirby Street, Raleigh, NC",
+                "availability": "Busy",
+                "extra": "5 Min Drive, Right Outside NCSU Campus"
+            },
+            {
+                "id": "Tet at Charleston",
+                "name": "Tet at Charleston",
+                "type": "New Years Event",
+                "date": "February 7th, 2027",
+                "day": "Sunday",
+                "start": "7:00 PM",
+                "arrive": "6:30 PM",
+                "location": "1051 Sam Rittenburg Blvd, Charleston, SC",
+                "availability": "Busy",
+                "extra": "4 Hr Drive+"
+            },
+            {
+                "id": "Allison Chan LNY Party",
+                "name": "Allison Chan LNY Party",
+                "type": "Lunar New Year Event",
+                "date": "February 13th, 2027",
+                "day": "Saturday",
+                "start": "4:30 PM",
+                "arrive": "4:00 PM",
+                "location": "801 Lancaster St, Durham, NC",
+                "availability": "Busy",
+                "extra": "30 Min Drive+"
+            },
+            {
+                "id": "Ceasar Virginia Casino",
+                "name": "Ceasar Virginia Casino",
+                "type": "Lunar New Year Event",
+                "date": "February 13th, 2027",
+                "day": "Saturday",
+                "start": "8:00 PM TBD",
+                "arrive": "7:15 PM TDB",
+                "location": "1100 W Main St, Danville, VA",
+                "availability": "Free",
+                "extra": "1 Hr 30 Min Drive+"
+            },
+            {
+                "id": "Ceasar Virginia Casino",
+                "name": "Ceasar Virginia Casino",
+                "type": "Lunar New Year Event",
+                "date": "February 14th, 2027",
+                "day": "Sunday",
+                "start": "10:00 PM TBD",
+                "arrive": "9:15 PM TDB",
+                "location": "1100 W Main St, Danville, VA",
+                "availability": "Maybe",
+                "extra": "1 Hr 30 Min Drive+"
+            }
+        ]
+    },
+    {
+        "name": "Kevin Sokphat",
+        "performances": [
+            {
+                "id": "Wedding Venue Open House",
+                "name": "Wedding Venue Open House",
+                "type": "Wedding Event",
+                "date": "January 9th, 2027",
+                "day": "Saturday",
+                "start": "12:30 PM",
+                "arrive": "12:00 PM",
+                "location": "101 Rand Mill Rd, Garner, NC",
+                "availability": "Free",
+                "extra": "15 Min Drive+, Photoshoot Only"
+            },
+            {
+                "id": "Cary House Party",
+                "name": "Cary House Party",
+                "type": "Lunary New Year Event",
+                "date": "January 23rd, 2026",
+                "day": "Saturday",
+                "start": "TBD",
+                "arrive": "TBD",
+                "location": "102 Amna Lake, Cary, NC",
+                "availability": "Free",
+                "extra": "15 Min Drive+"
+            },
+            {
+                "id": "Cary House Party",
+                "name": "Cary House Party",
+                "type": "Lunary New Year Event",
+                "date": "January 30th, 2026",
+                "day": "Saturday",
+                "start": "TBD",
+                "arrive": "TBD",
+                "location": "102 Amna Lake, Cary, NC",
+                "availability": "Maybe",
+                "extra": "15 Min Drive+"
+            },
+            {
+                "id": "Devin Bass' New Years Party",
+                "name": "Devin Bass' New Years Party",
+                "type": "New Years Event",
+                "date": "February 6th, 2027",
+                "day": "Saturday",
+                "start": "9:00 PM",
+                "arrive": "8:30 PM",
+                "location": "625 Kirby Street, Raleigh, NC",
+                "availability": "Free",
+                "extra": "5 Min Drive, Right Outside NCSU Campus"
+            },
+            {
+                "id": "Tet at Charleston",
+                "name": "Tet at Charleston",
+                "type": "New Years Event",
+                "date": "February 7th, 2027",
+                "day": "Sunday",
+                "start": "7:00 PM",
+                "arrive": "6:30 PM",
+                "location": "1051 Sam Rittenburg Blvd, Charleston, SC",
+                "availability": "Busy",
+                "extra": "4 Hr Drive+"
+            },
+            {
+                "id": "Allison Chan LNY Party",
+                "name": "Allison Chan LNY Party",
+                "type": "Lunar New Year Event",
+                "date": "February 13th, 2027",
+                "day": "Saturday",
+                "start": "4:30 PM",
+                "arrive": "4:00 PM",
+                "location": "801 Lancaster St, Durham, NC",
+                "availability": "Maybe",
+                "extra": "30 Min Drive+"
+            },
+            {
+                "id": "Ceasar Virginia Casino",
+                "name": "Ceasar Virginia Casino",
+                "type": "Lunar New Year Event",
+                "date": "February 13th, 2027",
+                "day": "Saturday",
+                "start": "8:00 PM TBD",
+                "arrive": "7:15 PM TDB",
+                "location": "1100 W Main St, Danville, VA",
+                "availability": "Maybe",
+                "extra": "1 Hr 30 Min Drive+"
+            },
+            {
+                "id": "Ceasar Virginia Casino",
+                "name": "Ceasar Virginia Casino",
+                "type": "Lunar New Year Event",
+                "date": "February 14th, 2027",
+                "day": "Sunday",
+                "start": "10:00 PM TBD",
+                "arrive": "9:15 PM TDB",
+                "location": "1100 W Main St, Danville, VA",
+                "availability": "Maybe",
+                "extra": "1 Hr 30 Min Drive+"
+            }
+        ]
+    },
+    {
+        "name": "John Pham",
+        "performances": [
+            {
+                "id": "Wedding Venue Open House",
+                "name": "Wedding Venue Open House",
+                "type": "Wedding Event",
+                "date": "January 9th, 2027",
+                "day": "Saturday",
+                "start": "12:30 PM",
+                "arrive": "12:00 PM",
+                "location": "101 Rand Mill Rd, Garner, NC",
+                "availability": "Maybe",
+                "extra": "15 Min Drive+, Photoshoot Only"
+            },
+            {
+                "id": "Cary House Party",
+                "name": "Cary House Party",
+                "type": "Lunary New Year Event",
+                "date": "January 23rd, 2026",
+                "day": "Saturday",
+                "start": "TBD",
+                "arrive": "TBD",
+                "location": "102 Amna Lake, Cary, NC",
+                "availability": "Maybe",
+                "extra": "15 Min Drive+"
+            },
+            {
+                "id": "Cary House Party",
+                "name": "Cary House Party",
+                "type": "Lunary New Year Event",
+                "date": "January 30th, 2026",
+                "day": "Saturday",
+                "start": "TBD",
+                "arrive": "TBD",
+                "location": "102 Amna Lake, Cary, NC",
+                "availability": "Maybe",
+                "extra": "15 Min Drive+"
+            },
+            {
+                "id": "Devin Bass' New Years Party",
+                "name": "Devin Bass' New Years Party",
+                "type": "New Years Event",
+                "date": "February 6th, 2027",
+                "day": "Saturday",
+                "start": "9:00 PM",
+                "arrive": "8:30 PM",
+                "location": "625 Kirby Street, Raleigh, NC",
+                "availability": "Free",
+                "extra": "5 Min Drive, Right Outside NCSU Campus"
+            },
+            {
+                "id": "Tet at Charleston",
+                "name": "Tet at Charleston",
+                "type": "New Years Event",
+                "date": "February 7th, 2027",
+                "day": "Sunday",
+                "start": "7:00 PM",
+                "arrive": "6:30 PM",
+                "location": "1051 Sam Rittenburg Blvd, Charleston, SC",
+                "availability": "Busy",
+                "extra": "4 Hr Drive+"
+            },
+            {
+                "id": "Allison Chan LNY Party",
+                "name": "Allison Chan LNY Party",
+                "type": "Lunar New Year Event",
+                "date": "February 13th, 2027",
+                "day": "Saturday",
+                "start": "4:30 PM",
+                "arrive": "4:00 PM",
+                "location": "801 Lancaster St, Durham, NC",
+                "availability": "Free",
+                "extra": "30 Min Drive+"
+            },
+            {
+                "id": "Ceasar Virginia Casino",
+                "name": "Ceasar Virginia Casino",
+                "type": "Lunar New Year Event",
+                "date": "February 13th, 2027",
+                "day": "Saturday",
+                "start": "8:00 PM TBD",
+                "arrive": "7:15 PM TDB",
+                "location": "1100 W Main St, Danville, VA",
+                "availability": "Free",
+                "extra": "1 Hr 30 Min Drive+"
+            },
+            {
+                "id": "Ceasar Virginia Casino",
+                "name": "Ceasar Virginia Casino",
+                "type": "Lunar New Year Event",
+                "date": "February 14th, 2027",
+                "day": "Sunday",
+                "start": "10:00 PM TBD",
+                "arrive": "9:15 PM TDB",
+                "location": "1100 W Main St, Danville, VA",
+                "availability": "Free",
+                "extra": "1 Hr 30 Min Drive+"
+            }
+        ]
+    }
 ]
