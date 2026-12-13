@@ -30,7 +30,7 @@
     },
     {
         "name": "Raleigh Iron Works",
-        "type": "Lunar New Years Event",
+        "type": "New Years Event",
         "date": "February 6th, 2027",
         "day": "Saturday",
         "start": "TBD",
@@ -47,6 +47,16 @@
         "arrive": "6:30 PM",
         "location": "1051 Sam Rittenburg Blvd, Charleston, SC",
         "extra": "4 Hr Drive+"
+    },
+    {
+        "name": "Epstein Island",
+        "type": "New Years Event",
+        "date": "February 27th, 2027",
+        "day": "Sunday",
+        "start": "TBD",
+        "arrive": "TBD",
+        "location": "102 Anna Lake Ln, Cary, NC",
+        "extra": "20 Min Drive+"
     },
     {
         "name": "Angel Bui's Wedding",
