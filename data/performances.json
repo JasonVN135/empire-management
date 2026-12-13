@@ -1,5 +1,44 @@
 [
     {
+        "name": "Envision Science Academy",
+        "type": "School Event",
+        "date": "January 8th, 2027",
+        "day": "Friday",
+        "start": "5:00 PM",
+        "arrive": "4:30 PM",
+        "location": "590 Traditions Grande Blvd, Wake Forest, NC",
+        "extra": "40 Min Drive+"
+    },
+    {
+        "name": "Duke Business School",
+        "type": "School Event",
+        "date": "February 4th, 2027",
+        "day": "Thursday",
+        "start": "5:00 PM",
+        "arrive": "4:30 PM",
+        "location": "100 Fuqua Drive, Durham, NC",
+        "extra": "30 Min Drive+"
+    },
+    {
+        "name": "Eva Langley's Elementary School Event",
+        "type": "School Event",
+        "date": "February 5th, 2027",
+        "day": "Friday",
+        "start": "8:00/9:00 AM TBD",
+        "arrive": "TBD",
+        "location": "TBD"
+    },
+    {
+        "name": "Raleigh Iron Works",
+        "type": "Lunar New Years Event",
+        "date": "February 6th, 2027",
+        "day": "Saturday",
+        "start": "TBD",
+        "arrive": "TBD",
+        "location": "1101 E Whitaker Mill Rd, Raleigh, NC",
+        "extra": "15 Min Drive+"
+    },
+    {
         "name": "Tet at Charleston",
         "type": "New Years Event",
         "date": "February 7th, 2027",
@@ -8,5 +47,15 @@
         "arrive": "6:30 PM",
         "location": "1051 Sam Rittenburg Blvd, Charleston, SC",
         "extra": "4 Hr Drive+"
+    },
+    {
+        "name": "Angel Bui's Wedding",
+        "type": "Wedding Event",
+        "date": "May 1st, 2027",
+        "day": "Saturday",
+        "start": "TBD",
+        "arrive": "TBD",
+        "location": "523 Pea Ridge Rd, New Hill, NC",
+        "extra": "25 Min Drive+"
     }
 ]

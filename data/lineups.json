@@ -1,6 +1,6 @@
 [
     {
-        "name": "Wedding Venue Open House",
+        "name": "Tiffany's Wedding Venue Open House",
         "type": "Wedding Event",
         "date": "January 9th, 2027",
         "day": "Saturday",
@@ -95,6 +95,23 @@
             ]
         }
     },
+        {
+        "name": "Tet at Charleston",
+        "type": "New Years Event",
+        "date": "February 7th, 2027",
+        "day": "Sunday",
+        "start": "7:00 PM",
+        "arrive": "6:30 PM",
+        "location": "1051 Sam Rittenburg Blvd, Charleston, SC",
+        "extra": "4 Hr Drive+",
+        "performers": {
+            "People So Far": [
+                "Jayden Ly",
+                "Peter Nguyen",
+                "Dominic Nguyen"
+            ]
+        }
+    },
     {
         "name": "Allison Chan LNY Party",
         "type": "Lunar New Year Event",
@@ -120,10 +137,10 @@
         "type": "Lunar New Year Event",
         "date": "February 13th, 2027",
         "day": "Saturday",
-        "start": "8:00 PM TBD",
-        "arrive": "7:15 PM TDB",
+        "start": "8:00 PM and 10:00 PM",
+        "arrive": "7:15 PM",
         "location": "1100 W Main St, Danville, VA",
-        "extra": "1 Hr 30 Min Drive+",
+        "extra": "1 Hr 30 Min Drive+, Double Performance",
         "performers": {
             "Band": [
                 "Jason Nguyen",
