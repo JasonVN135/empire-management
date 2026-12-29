@@ -1,71 +1,32 @@
 [
     {
-        "name": "Envision Science Academy",
-        "type": "School Event",
-        "date": "January 8th, 2027",
-        "day": "Friday",
-        "start": "5:00 PM",
-        "arrive": "4:30 PM",
-        "location": "590 Traditions Grande Blvd, Wake Forest, NC",
-        "extra": "40 Min Drive+"
-    },
-    {
-        "name": "Duke Business School",
-        "type": "School Event",
-        "date": "February 4th, 2027",
-        "day": "Thursday",
-        "start": "5:00 PM",
-        "arrive": "4:30 PM",
-        "location": "100 Fuqua Drive, Durham, NC",
-        "extra": "30 Min Drive+"
-    },
-    {
-        "name": "Eva Langley's Elementary School Event",
-        "type": "School Event",
+        "name": "Heather Harden Library Event",
+        "type": "New Years Event",
         "date": "February 5th, 2027",
         "day": "Friday",
-        "start": "8:00/9:00 AM TBD",
-        "arrive": "TBD",
-        "location": "TBD"
+        "start": "6:30 PM",
+        "arrive": "6:00 PM",
+        "location": "4276 W Church Street, Farmville, NC",
+        "extra": "1 Hr 10 Min Drive+"
     },
     {
-        "name": "Raleigh Iron Works",
+        "name": "Anna Phan Lunar New Years",
         "type": "New Years Event",
         "date": "February 6th, 2027",
         "day": "Saturday",
         "start": "TBD",
         "arrive": "TBD",
-        "location": "1101 E Whitaker Mill Rd, Raleigh, NC",
+        "location": "116 Birklands Drive, Cary, NC",
         "extra": "15 Min Drive+"
     },
     {
-        "name": "Tet at Charleston",
-        "type": "New Years Event",
-        "date": "February 7th, 2027",
-        "day": "Sunday",
-        "start": "7:00 PM",
-        "arrive": "6:30 PM",
-        "location": "1051 Sam Rittenburg Blvd, Charleston, SC",
-        "extra": "4 Hr Drive+"
-    },
-    {
-        "name": "Epstein Island",
-        "type": "New Years Event",
-        "date": "February 27th, 2027",
-        "day": "Sunday",
-        "start": "TBD",
-        "arrive": "TBD",
-        "location": "102 Anna Lake Ln, Cary, NC",
-        "extra": "20 Min Drive+"
-    },
-    {
-        "name": "Angel Bui's Wedding",
+        "name": "Shivangi and Brandon Wedding",
         "type": "Wedding Event",
-        "date": "May 1st, 2027",
+        "date": "May 15th, 2027",
         "day": "Saturday",
-        "start": "TBD",
-        "arrive": "TBD",
-        "location": "523 Pea Ridge Rd, New Hill, NC",
-        "extra": "25 Min Drive+"
+        "start": "5:00 PM",
+        "arrive": "4:30 PM",
+        "location": "13371 Wake Union Church Rd, Wake Forest, NC ",
+        "extra": "30 Min Drive+"
     }
 ]

@@ -4,14 +4,58 @@
         "type": "Wedding Event",
         "date": "January 9th, 2027",
         "day": "Saturday",
-        "start": "12:30 PM",
+        "start": "12:30/3:00 PM",
         "arrive": "12:00 PM",
         "location": "101 Rand Mill Rd, Garner, NC",
         "extra": "15 Min Drive+, Photoshoot Only",
         "performers": {
+            "Band": [
+                "Jason Nguyen",
+                "Angelina Nguyen"
+            ],
             "Lion 1": [
                 "Steven Pham",
                 "Kevin Sokphat"
+            ]
+        }
+    },
+    {
+        "name": "Duke Business School",
+        "type": "School Event",
+        "date": "February 4th, 2027",
+        "day": "Thursday",
+        "start": "5:00 PM",
+        "arrive": "4:30 PM",
+        "location": "100 Fuqua Drive, Durham, NC",
+        "extra": "30 Min Drive+",
+        "performers": {
+            "Band": [
+                "Jason Nguyen",
+                "Jayden Ly"
+            ],
+            "Lion 1": [
+                "Peter Nguyen",
+                "Kevin Sokphat"
+            ],
+            "Lion 2": [
+                "Nathan Kao",
+                "Dominic Nguyen"
+            ]
+        }
+    },
+    {
+        "name": "Eva Langley's Elementary School Event",
+        "type": "School Event",
+        "date": "February 5th, 2027",
+        "day": "Friday",
+        "start": "8:00 AM",
+        "arrive": "7:30 AM",
+        "location": "1440 Carmel Rd, Charlotte, NC",
+        "extra": "2.5 Hr Drive+, TBD",
+        "performers": {
+            "People So Far": [
+                "Nathan Kao",
+                "Dominic Nguyen"
             ]
         }
     },
@@ -27,7 +71,7 @@
         "performers": {
             "Band": [
                 "Jason Nguyen",
-                "Dominic Nguyen"
+                "TBD"
             ],
             "Lion 1": [
                 "Steven Pham",
@@ -43,27 +87,20 @@
         "start": "5:00 PM",
         "arrive": "4:30 PM",
         "location": "4850 Roberta Rd, Concord NC",
-        "extra": "2 Hr 20 Min Drive+",
+        "extra": "2 Hr 20 Min Drive+, CANCELED",
         "performers": {
-            "Band": [
-                "Jason Nguyen",
-                "Dominic Nguyen"
-            ],
-            "Lion 1": [
-                "Nathan Kao",
-                "Kevin Sokphat"
-            ]
+            "Nope": []
         }
     },
     {
         "name": "Lunar New Years at Open Rice",
-        "type": "Lunar New Years",
+        "type": "New Years Event",
         "date": "February 6th, 2027",
         "day": "Saturday",
         "start": "TBD",
         "arrive": "TBD",
         "location": "1100 Metropolitan Ave Unit 100, Charlotte, NC",
-        "extra": "2 Hr 40 Min Drive+, POSSIBLE CANCEL",
+        "extra": "2 Hr 40 Min Drive+, CANCELED",
         "performers": {
             "Band": [
                 "Jason Nguyen",
@@ -71,6 +108,26 @@
             ],
             "Lion 1": [
                 "Peter Nguyen",
+                "Dominic Nguyen"
+            ]
+        }
+    },
+    {
+        "name": "Raleigh Iron Works",
+        "type": "New Years Event",
+        "date": "February 6th, 2027",
+        "day": "Saturday",
+        "start": "TBD",
+        "arrive": "TBD",
+        "location": "1101 E Whitaker Mill Rd, Raleigh, NC",
+        "extra": "15 Min Drive+",
+        "performers": {
+            "Band": [
+                "Jason Nguyen",
+                "Angelina Nguyen"
+            ],
+            "Lion 1": [
+                "Nathan Kao",
                 "Dominic Nguyen"
             ]
         }
@@ -95,7 +152,7 @@
             ]
         }
     },
-        {
+    {
         "name": "Tet at Charleston",
         "type": "New Years Event",
         "date": "February 7th, 2027",
@@ -114,7 +171,7 @@
     },
     {
         "name": "Allison Chan LNY Party",
-        "type": "Lunar New Year Event",
+        "type": "New Years Event",
         "date": "February 13th, 2027",
         "day": "Saturday",
         "start": "4:30 PM",
@@ -128,13 +185,13 @@
             ],
             "Lion 1": [
                 "Steven Pham",
-                "John Pham"
+                "Dominic Nguyen"
             ]
         }
     },
     {
         "name": "Ceasar Virginia Casino",
-        "type": "Lunar New Year Event",
+        "type": "New Years Event",
         "date": "February 13th, 2027",
         "day": "Saturday",
         "start": "8:00 PM and 10:00 PM",
@@ -157,13 +214,33 @@
         }
     },
     {
+        "name": "Epstein Island",
+        "type": "New Years Event",
+        "date": "February 27th, 2027",
+        "day": "Sundary",
+        "start": "TBD",
+        "arrive": "TBD",
+        "location": "102 Anna Lake Ln, Cary, NC",
+        "extra": "20 Min Drive+",
+        "performers": {
+            "Band": [
+                "Jason Nguyen",
+                "Angelina Nguyen"
+            ],
+            "Lion 1": [
+                "Peter Nguyen",
+                "Dominic Nguyen"
+            ]
+        }
+    },
+    {
         "name": "Katrina Cortes McComirck's Wedding",
-        "type": "Wedding",
+        "type": "Wedding Event",
         "date": "March 27th, 2027",
         "day": "Saturday",
         "start": "TBD",
         "arrive": "TBD",
-        "location": "9625 SC-90, Longs, SC 29568",
+        "location": "9625 SC-90, Longs, SC",
         "extra": "2 Hr 40 Min Drive+",
         "performers": {
             "Band": [
@@ -177,6 +254,30 @@
             "Lion 2": [
                 "Peter Nguyen",
                 "Dominic Nguyen"
+            ]
+        }
+    },
+    {
+        "name": "Angel Bui's Wedding",
+        "type": "Wedding Event",
+        "date": "May 1st, 2027",
+        "day": "Saturday",
+        "start": "TBD",
+        "arrive": "TBD",
+        "location": "523 Pea Ridge Rd, New Hill, NC",
+        "extra": "25 Min Drive+",
+        "performers": {
+            "Band": [
+                "Jason Nguyen",
+                "Kiki Quinn"
+            ],
+            "Lion 1": [
+                "Peter Nguyen",
+                "Dominic Nguyen"
+            ],
+            "Lion 2": [
+                "Jayden Ly",
+                "Steven Pham"
             ]
         }
     }

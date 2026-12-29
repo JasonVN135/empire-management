@@ -1,65 +1,70 @@
 {
-    "Wedding Venue Open House": {
+    "Envision Science Academy": {
         "Free": [
             "Jayden Ly",
-            "Angelina Nguyen",
-            "Nathan Kao",
-            "Steven Pham",
-            "Dominic Nguyen",
-            "Kevin Sokphat"
-        ],
-        "Maybe": [
-            "Jason Nguyen",
-            "John Pham"
-        ],
-        "Busy": [
-            "Peter Nguyen",
-            "Kiki Quinn"
-        ]
-    },
-    "Cary House Party": {
-        "Free": [
-            "Jayden Ly",
-            "Jayden Ly",
-            "Angelina Nguyen",
-            "Peter Nguyen",
-            "Nathan Kao",
-            "Steven Pham",
-            "Steven Pham",
-            "Dominic Nguyen",
-            "Dominic Nguyen",
-            "Kevin Sokphat",
-            "John Pham",
-            "John Pham"
-        ],
-        "Maybe": [
-            "Jason Nguyen",
-            "Jason Nguyen",
             "Kiki Quinn",
-            "Kevin Sokphat"
+            "Peter Nguyen",
+            "Nathan Kao",
+            "Jason Nguyen"
+        ],
+        "Maybe": [
+            "Angelina Nguyen"
         ],
         "Busy": [
+            "Dominic Nguyen",
+            "Steven Pham",
+            "Kevin Sokphat"
+        ]
+    },
+    "Duke Business School": {
+        "Free": [
+            "Jayden Ly",
             "Nathan Kao",
+            "Dominic Nguyen",
+            "Steven Pham",
+            "Jason Nguyen",
+            "Kevin Sokphat"
+        ],
+        "Maybe": [
+            "Peter Nguyen",
+            "Angelina Nguyen"
+        ],
+        "Busy": [
             "Kiki Quinn"
         ]
     },
-    "Devin Bass' New Years Party": {
+    "Eva Langley's Elementary School Event": {
         "Free": [
-            "Jayden Ly",
-            "Angelina Nguyen",
-            "Peter Nguyen",
             "Nathan Kao",
-            "Steven Pham",
-            "Dominic Nguyen",
-            "Kevin Sokphat",
-            "John Pham"
+            "Dominic Nguyen"
         ],
         "Maybe": [
+            "Steven Pham",
             "Jason Nguyen"
         ],
         "Busy": [
-            "Kiki Quinn"
+            "Jayden Ly",
+            "Kiki Quinn",
+            "Peter Nguyen",
+            "Angelina Nguyen",
+            "Kevin Sokphat"
         ]
+    },
+    "Raleigh Iron Works": {
+        "Free": [
+            "Nathan Kao",
+            "Dominic Nguyen",
+            "Steven Pham",
+            "Jason Nguyen",
+            "Angelina Nguyen"
+        ],
+        "Maybe": [
+            "Jayden Ly",
+            "Kiki Quinn",
+            "Peter Nguyen",
+            "Kevin Sokphat"
+        ],
+        "Busy": []
     },
     "Tet at Charleston": {
         "Free": [
@@ -68,69 +73,47 @@
             "Dominic Nguyen"
         ],
         "Maybe": [
-            "Jason Nguyen",
-            "Steven Pham"
-        ],
-        "Busy": [
-            "Angelina Nguyen",
-            "Nathan Kao",
-            "Kiki Quinn",
-            "Kevin Sokphat",
-            "John Pham"
-        ]
-    },
-    "Allison Chan LNY Party": {
-        "Free": [
-            "Jason Nguyen",
-            "Jayden Ly",
-            "Angelina Nguyen",
-            "Peter Nguyen",
-            "Nathan Kao",
             "Steven Pham",
-            "Dominic Nguyen",
-            "John Pham"
-        ],
-        "Maybe": [
+            "Jason Nguyen",
             "Kevin Sokphat"
         ],
         "Busy": [
-            "Kiki Quinn"
-        ]
-    },
-    "Ceasar Virginia Casino 1": {
-        "Free": [
-            "Jason Nguyen",
-            "Jayden Ly",
-            "Peter Nguyen",
-            "Nathan Kao",
-            "Dominic Nguyen",
             "Kiki Quinn",
-            "John Pham"
-        ],
-        "Maybe": [
-            "Steven Pham",
-            "Kevin Sokphat"
-        ],
-        "Busy": [
+            "Nathan Kao",
             "Angelina Nguyen"
         ]
     },
-    "Ceasar Virginia Casino 2": {
+    "Epstein Island": {
         "Free": [
-            "Jason Nguyen",
-            "Jayden Ly",
-            "Dominic Nguyen",
             "Peter Nguyen",
-            "John Pham"
+            "Dominic Nguyen",
+            "Angelina Nguyen"
         ],
         "Maybe": [
-            "Kiki Quinn",
-            "Kevin Sokphat"
+            "Jayden Ly",
+            "Steven Pham",
+            "Jason Nguyen"
         ],
         "Busy": [
-            "Angelina Nguyen",
+            "Kiki Quinn",
             "Nathan Kao",
-            "Steven Pham"
+            "Kevin Sokphat"
         ]
+    },
+    "Angel Bui's Wedding": {
+        "Free": [
+            "Jayden Ly",
+            "Kiki Quinn",
+            "Peter Nguyen",
+            "Dominic Nguyen",
+            "Steven Pham",
+            "Jason Nguyen",
+            "Angelina Nguyen"
+        ],
+        "Maybe": [
+            "Nathan Kao",
+            "Kevin Sokphat"
+        ],
+        "Busy": []
     }
 }
